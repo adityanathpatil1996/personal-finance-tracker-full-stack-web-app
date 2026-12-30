@@ -1,0 +1,17 @@
+.layout {
+    min-height: 100vh;
+    background-color: #111827;
+    color: white;
+}
+
+.layout-content {
+    display: flex;
+    min-height: calc(100vh - 64px);
+    background-color: #111827;
+}
+
+.layout-content main {
+    flex: 1;
+    padding: 24px;
+    background-color: #111827;
+}

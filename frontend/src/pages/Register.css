@@ -1,0 +1,53 @@
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #111827;
+    color: white;
+}
+
+.register-page form {
+    width: 350px;
+    padding: 30px;
+    background-color: #202938;
+    border-radius: 10px;
+}
+
+.register-page form div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.register-page input {
+    padding: 10px;
+    border: 1px solid #475569;
+    border-radius: 5px;
+    background-color: #111827;
+    color: white;
+}
+
+.register-page button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #3B82F6;
+    color: white;
+    cursor: pointer;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-link button {
+    width: auto;
+    padding: 0;
+    background: none;
+    color: #60A5FA;
+}
